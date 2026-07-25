@@ -1,0 +1,9 @@
+name: safe-reminders
+version: "0.1.0"
+description: "Conversation-scoped exact-text reminders backed by Hermes cron, without exposing cron execution controls."
+author: vforge-labs
+kind: standalone
+platforms:
+  - linux
+provides_tools:
+  - reminder
