@@ -37,7 +37,9 @@ This is a tool-level boundary inside the Hermes process, not an operating-system
 - Python 3.11+
 - Hermes Agent with the plugin API and cron modules used by this release
 
-Version `0.1.0` was developed against Hermes Agent `0.18.2`, local build `v2026.7.7.2-1030-g75467998f`, and is tested in CI against a pinned Hermes commit plus current upstream `main`.
+Version `0.1.0` was developed against Hermes Agent `0.18.2`, local build `v2026.7.7.2-1030-g75467998f`, and was tested locally against both that build and upstream commit `62e07223d630c122317d5bed3102d24bd1144976`.
+
+Automated compatibility CI is tracked in [issue #1](https://github.com/vforge-labs/hermes-safe-reminders/issues/1) and must pass before the `v0.1.0` release is created.
 
 The plugin imports Hermes internal cron APIs. Review compatibility notes before upgrading Hermes across major internal changes.
 
